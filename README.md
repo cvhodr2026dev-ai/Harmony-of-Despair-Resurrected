@@ -76,7 +76,7 @@ All of the game's DLC (characters, stages and music) is part of the game.
 
     Nintendo DS:
       16. Castlevania: Portrait of Ruin - DS ROM (USA), .nds
-      17. Castlevania: Order of Ecclesia - DS ROM (USA), .nds
+      17. Castlevania: Order of Ecclesia - DS ROM (U), .nds
 
     PlayStation:
       18. SOTN Ultimate v1.4 - PS1 disc image (.bin), "SOTN Ultimate (PS1
