@@ -6,7 +6,7 @@
   Do not run hod.exe from inside the zip window: Windows would run it from a
   temporary folder that gets deleted.
 
-  The game's graphics, sound, music and data are not in this download: they
+ The game's graphics, sound, music and data are not in this download: they
   are made on your PC, at the first start, from your own copies of the games
   listed in section 2.
 
@@ -23,7 +23,8 @@ CONTENTS
   9. Folders and files
  10. Troubleshooting
  11. Licences
- 12. Changelog
+ 12. Credits
+ 13. Changelog
 
 
 --------------------------------------------------------------------------------
@@ -51,8 +52,11 @@ All of the game's DLC (characters, stages and music) is part of the game.
 --------------------------------------------------------------------------------
 2. WHAT YOU NEED
 --------------------------------------------------------------------------------
-  - Windows 10 or 11, 64-bit
-  - A graphics card that supports DirectX 11
+  - Windows 10 (version 1803 or newer) or Windows 11, 64-bit
+  - A processor with at least 2 cores that supports SSE4.2: Intel Core i3 / i5 /
+    i7 or newer, or AMD FX / Ryzen or newer. 4 or more threads recommended.
+  - 4 GB of RAM
+  - A graphics card that supports DirectX 11 (feature level 11.0)
   - About 1.5 GB of free disk space (the game data made at the first start is
     about 1 GB)
   - An Xbox-compatible controller (recommended) or a keyboard
@@ -75,8 +79,10 @@ All of the game's DLC (characters, stages and music) is part of the game.
       14.-15. Music Pack 1 and Music Pack 2
 
     Nintendo DS:
-      16. Castlevania: Portrait of Ruin - DS ROM (USA), .nds
-      17. Castlevania: Order of Ecclesia - DS ROM (U), .nds
+      16. Castlevania: Portrait of Ruin - DS ROM, North American release,
+          .nds (any clean dump of it: named "(USA)" or "(U)", trimmed or not)
+      17. Castlevania: Order of Ecclesia - DS ROM, North American release,
+          .nds (any clean dump of it: named "(USA)" or "(U)", trimmed or not)
 
     PlayStation:
       18. SOTN Ultimate v1.4 - PS1 disc image (.bin), "SOTN Ultimate (PS1
@@ -160,14 +166,18 @@ in its Properties > Compatibility.
 --------------------------------------------------------------------------------
   - New versions are published on the project's GitHub releases page:
       https://github.com/cvhodr2026dev-ai/Harmony-of-Despair-Resurrected/releases
-  - To update: close the game, extract the new zip over your game folder
-    (replace the files when Windows asks), and start hod.exe. Any game data
-    the new version changes is made again from your files at that start.
+  - hod.exe looks for a new version each time it starts (a few seconds at
+    most; nothing happens without an internet connection). When there is
+    one it asks first, then downloads it, checks that it is the project's
+    own signed release, installs it and starts the game again.
+  - To update by hand instead: close the game, extract the new zip over your
+    game folder (replace the files when Windows asks), and start hod.exe.
+    Either way, any game data the new version changes is made again from
+    your files at that start.
   - Your saves, profiles and settings (Save Data, hod.ini) are never touched.
   - Online play only matches players on the same version, so keep up to date
     to play with others.
-  - Development of the project, and community updates can be found on the discord
-    server: https://discord.gg/d2fgtV2g9X
+  - Development of the project, and community updates can be found on the discord server: https://discord.gg/d2fgtV2g9X
 
 
 --------------------------------------------------------------------------------
@@ -210,6 +220,7 @@ Default keys:
   W                     RT action (also opens chests, pulls levers)
   Enter                 Start (pause / book)
   Backspace or Escape   Phrases (Back)
+  T                     Chat (online): opens the chat window
   D                     Zoom (the right stick click: steps through the zoom
                         levels set in Camera Settings)
 
@@ -233,10 +244,6 @@ file (Save Data\keyboard.ini) if you prefer editing it there.
 
 Other keys:
   Alt + Enter           Switch between a window and borderless full screen
-  F9                    Box view on/off: draws the game's own hit and hurt
-                        boxes over the picture.
-  F11 / F12             Developer keys - do not use. (F12 records a debug
-                        capture of the screen and can fill your disk quickly.)
 
 
 --------------------------------------------------------------------------------
@@ -247,6 +254,10 @@ Other keys:
     resolution), and Vsync on/off. "Apply" asks "Keep these settings?" - if you
     don't answer within 15 seconds, the old settings come back.
   - Screen, Camera and Window settings are the game's own pages (zoom etc.).
+  - Language Settings: English, Japanese, German, French, Spanish or Italian
+    (also asked once at the very first start). A change is used from the next
+    start of the game. Text added by this project is English in every
+    language for now.
 The picture always keeps the game's 16:9 shape; other screen shapes get bars.
 
 
@@ -254,6 +265,20 @@ The picture always keeps the game's 16:9 shape; other screen shapes get bars.
 8. MAJOR FEATURES AND CHANGES
 --------------------------------------------------------------------------------
 NEW PLAYABLE CHARACTERS
+  Stella & Loretta ("Sisters" in the lobby)
+    Two sisters in one character: every stage starts as Stella, and Y swaps
+    to the other sister at any time (also in the air).
+    - Each sister has her own X weapon and her own sub-weapons (B); defensive
+      gear is shared. On the Status page, Y flips between them.
+    - Stella fights with her sword. Her sub-weapons: Kamaitachi, Fujin-giri,
+      Fujinzan, Higanbana and Dai-hyojin, plus the Knife, Kunai, R. Dagger
+      and Kunimitsu.
+    - Loretta casts ice. Her sub-weapons: Grando, Raging Frost, Cocytus and
+      Ice Fall (all owned from the start), and Higanbana Tokaben.
+    - Levitate (both): hold RB in the air to float; it uses MP. Both sisters
+      can attack while levitating.
+    - Their power grows with the total of their sub-weapon levels, and both
+      have their own voices.
   Adult Maria (Symphony of the Night)
     A separate character - the original young Maria is still there.
     - X: Owl that flies straight ahead and returns. Y: Kick, which gets a
@@ -270,8 +295,9 @@ NEW PLAYABLE CHARACTERS
     - Sub-weapons Max Shot, Optical Shot, Quadruple Ignis (a leaping flame
       kick) and Torpor Crystal, all owned from the start; moves cost MP.
   Axe Armor
-    - His own axe, Alucard's shields on Y, a slide and dive kick, and his own
-      sub-weapons including Cross Axe and Disc Axe.
+    - His own axe, Alucard's shields on Y, a rolling slide and dive kicks with
+      after-images, a raised axe on Up, and his own sub-weapons including
+      Cross Axe and Disc Axe.
 
 EXPANDED CHARACTERS
   Jonathan
@@ -312,6 +338,8 @@ MENUS AND SYSTEM
   - Full keyboard support with its own settings page.
   - Video settings: windowed / borderless / full screen, resolution, vsync.
   - The Martial Arts page scrolls when a character has more than five.
+  - In-group chat (online): press T to talk to the other players of your
+    group, in the lobby and during stages (keyboard only for now).
   - Multiplayer (early - expect rough edges): Host Game (co-op or survival,
     max players, difficulty, public or private, game name, optional password)
     and Join Game (a list of open public games with region and ping, or join
@@ -341,6 +369,10 @@ MENUS AND SYSTEM
                           them again.
   Save Data\built.txt     Which game data has been made. Delete it to have
                           everything made again at the next start.
+  Save Data\language.ini  The language you chose (delete it to be asked
+                          again at the next start).
+  Chest Drop List.txt     What every chest in every stage can give, and the
+                          chances for each character.
   hod.ini                 Optional extra settings (yours).
   hod.log                 Written each start; useful for bug reports.
 
@@ -388,3 +420,16 @@ Save Data\built.txt and start the game.
   - XenonRecomp (MIT licence; its XEX code comes from the Xenia project, BSD
     licence) and tiny-AES-c (public domain) are built into hod.exe to read the
     Xbox 360 files.
+
+
+--------------------------------------------------------------------------------
+12. CREDITS
+--------------------------------------------------------------------------------
+  Contributors
+    - Goranicle: Spritework and Voicework
+    - Lucyfar: Bugtesting and Web Compendium
+
+  Claude AI
+    Much of this project's programming, research and tooling was done with
+    Claude, an AI assistant made by Anthropic.
+
