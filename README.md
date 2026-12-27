@@ -1,14 +1,20 @@
+================================================================================
   HARMONY OF DESPAIR RESURRECTED
+================================================================================
 
-  EXTRACT THE ZIP FIRST 
-  Right-click the zip  "Extract All...", then open the extracted
+  EXTRACT THE ZIP FIRST
+  Right-click the zip > "Extract All...", then open the extracted
   "Harmony of Despair Resurrected" folder and run hod.exe from there.
   Do not run hod.exe from inside the zip window: Windows would run it from a
   temporary folder that gets deleted.
 
- The game's graphics, sound, music and data are not in this download: they
+  The game's graphics, sound, music and data are not in this download: they
   are made on your PC, at the first start, from your own copies of the games
-  listed in section 2.
+  listed in section 2. (Only the instruction manual shows some pictures from
+  the game.)
+
+  New here? Open "Harmony of Despair Resurrected Manual.pdf": 288 pages on
+  installing, playing, all 18 hunters, every chapter, enemy and item.
 
 
 CONTENTS
@@ -44,7 +50,8 @@ turns the Xbox 360 game into a native Windows program:
   - On top of that, a lot of new content was added: new playable characters,
     new weapons, sub-weapons, spells, glyphs and moves, many brought over from
     other Castlevania games (Portrait of Ruin, Order of Ecclesia, Symphony of
-    the Night), balanced to fit Harmony of Despair.
+    the Night, Harmony of Dissonance, Circle of the Moon), balanced to fit
+    Harmony of Despair.
 
 All of the game's DLC (characters, stages and music) is part of the game.
 
@@ -61,8 +68,10 @@ All of the game's DLC (characters, stages and music) is part of the game.
     about 1 GB)
   - An Xbox-compatible controller (recommended) or a keyboard
 
-  - Your own copies of these 18 files. The game checks each one (size and
-    SHA-256 fingerprint), so they must be these exact versions:
+  - Your own copies of these 22 files (18 until version 0.55.0). The game
+    checks each one. The Xbox 360 files and the PlayStation disc must be
+    these exact versions; of the Nintendo DS and Game Boy Advance games any
+    version will do:
 
     Xbox 360 - Castlevania: Harmony of Despair, as stored on your console's
     hard drive (title folder 58410A7A):
@@ -79,17 +88,39 @@ All of the game's DLC (characters, stages and music) is part of the game.
       14.-15. Music Pack 1 and Music Pack 2
 
     Nintendo DS:
-      16. Castlevania: Portrait of Ruin - DS ROM, North American release,
-          .nds (any clean dump of it: named "(USA)" or "(U)", trimmed or not)
-      17. Castlevania: Order of Ecclesia - DS ROM, North American release,
-          .nds (any clean dump of it: named "(USA)" or "(U)", trimmed or not)
+      16. Castlevania: Portrait of Ruin - DS ROM (.nds), any version
+      17. Castlevania: Order of Ecclesia - DS ROM (.nds), any version
+          The setup looks for the parts it needs inside your file. The USA
+          and European versions of these two were tested.
+      18. Castlevania: Dawn of Sorrow - DS ROM (.nds), any version
+          (new in 0.56.0)
+
+    Game Boy Advance (all new in 0.56.0; .gba files of any region or
+    re-release, also from the Advance Collection):
+      19. Castlevania: Circle of the Moon (named just "Castlevania" in
+          Europe)
+      20. Castlevania: Harmony of Dissonance
+      21. Castlevania: Aria of Sorrow
+          The Castlevania Double Pack counts for both 20 and 21.
+
+    Dawn of Sorrow and Aria of Sorrow are not used yet. They are asked for
+    now so that later versions do not need more games from you.
 
     PlayStation:
-      18. SOTN Ultimate v1.4 - PS1 disc image (.bin), "SOTN Ultimate (PS1
+      22. SOTN Ultimate v1.4 - PS1 disc image (.bin), "SOTN Ultimate (PS1
           Version) v1.4.bin". SOTN Ultimate is a fan mod of Symphony of the
           Night; you build its disc yourself from three of your own discs
           with "SOTN Ultimate v1.4 Builder.html", included in this download
           (see "Building the SOTN Ultimate disc" below).
+
+  The easy way: put all of these files into one folder (sub-folders are fine),
+  start the game and drag that folder onto the setup window.
+    - Zipped files (.zip) can be used as they are. What the game needs from them
+      is unpacked into Save Data\Unzipped game files; keep that folder.
+      .7z and .rar files must be unpacked first.
+    - Files you put beside hod.exe are found without asking.
+    - When an update needs another game, the setup also looks in the folders
+      where your other files are.
 
   Building the SOTN Ultimate disc
     1. Make disc images of your own copies of these three games. They must be
@@ -110,7 +141,7 @@ All of the game's DLC (characters, stages and music) is part of the game.
     Use this v1.4 builder: newer SOTN Ultimate releases (v1.5 and later)
     build a different disc, which this version of the game does not accept.
 
-  Your files are only read, never changed, copied or sent anywhere. Keep them
+  Your files are only read, never changed or sent anywhere. Keep them
   where they are after setup: the game remembers where they are, checks for
   them every time it starts, and builds the new data of each new version from
   them. If you move, rename or delete one, the setup window comes back and asks
@@ -128,19 +159,26 @@ in its Properties > Compatibility.
     program is not code-signed. Click "More info", then "Run anyway".
     Some antivirus programs may also scan it the first time.
 
- 2. The "your game files" window lists the 18 required files.
+ 2. The "your game files" window lists the 22 required files.
       Look in a folder...  pick a folder holding your files (its sub-folders
                            are searched too). Every file found is checked.
       Choose file...       point to one file yourself.
+      Drag and drop        files, folders and .zip files can be dropped onto
+                           the window.
     Each row shows "OK" once its file is checked. "WRONG FILE" means the file
     is not one of the files the game needs, or not the right version of it.
-    When all 18 rows are OK, press Start.
+    For a DS or GBA game it also says what is missing (Save Data\
+    rom_check.txt has the details).
+    When all 22 rows are OK, press Start.
+    Updating from an older version? Your 18 files are remembered; only the
+    four new ones are asked for.
 
  3. The game is then prepared from your files (a few minutes, shown in a
     progress window): the files inside your Xbox 360 packages, the game's own
-    changes and additions, and the sounds and pictures taken from your DS and
-    PlayStation games. Every file is checked as it is made. If you close the
-    window midway, nothing is broken: the next start carries on.
+    changes and additions, and the sounds and pictures taken from your
+    DS, Game Boy Advance and PlayStation games. Every file is checked as
+    it is made. If you close the window midway, nothing is broken: the
+    next start carries on.
 
  4. The game starts. It asks you to create a profile: type a name (up to 15
     characters). Your profile holds your saves and settings and loads
@@ -170,15 +208,18 @@ in its Properties > Compatibility.
     most; nothing happens without an internet connection). When there is
     one it asks first, then downloads it, checks that it is the project's
     own signed release, installs it and starts the game again.
-  - To update by hand instead: close the game, extract the new zip over your
-    game folder (replace the files when Windows asks), and start hod.exe.
+  - To update by hand instead: close the game, then extract the new zip into
+    the folder that CONTAINS your game folder, so its "Harmony of Despair
+    Resurrected" folder lands on yours (replace the files when Windows asks),
+    and start hod.exe. If the new version ends up as a second copy inside
+    your game folder, its hod.exe notices and offers to install it into your
+    game folder, where your saves are.
     Either way, any game data the new version changes is made again from
     your files at that start.
   - Your saves, profiles and settings (Save Data, hod.ini) are never touched.
   - Online play only matches players on the same version, so keep up to date
     to play with others.
   - Development of the project, and community updates can be found on the discord server: https://discord.gg/d2fgtV2g9X
-
 
 --------------------------------------------------------------------------------
 5. CONTROLS - CONTROLLER
@@ -253,11 +294,15 @@ Other keys:
   - Video Settings: Windowed, Borderless Full Screen or Full Screen (choose the
     resolution), and Vsync on/off. "Apply" asks "Keep these settings?" - if you
     don't answer within 15 seconds, the old settings come back.
+  - Display (Video Settings): with more than one monitor, choose which one
+    the game uses. The window opens where you left it last time (place,
+    size, maximized, monitor).
   - Screen, Camera and Window settings are the game's own pages (zoom etc.).
-  - Language Settings: English, Japanese, German, French, Spanish or Italian
-    (also asked once at the very first start). A change is used from the next
-    start of the game. Text added by this project is English in every
-    language for now.
+  - Language Settings: English, Japanese, German, French, Spanish, Italian or
+    Brazilian Portuguese (also asked once at the very first start). A change
+    is used from the next start of the game. Our own menus follow the language;
+    the new characters' and items' texts are English except in Brazilian
+    Portuguese.
 The picture always keeps the game's 16:9 shape; other screen shapes get bars.
 
 
@@ -265,14 +310,43 @@ The picture always keeps the game's 16:9 shape; other screen shapes get bars.
 8. MAJOR FEATURES AND CHANGES
 --------------------------------------------------------------------------------
 NEW PLAYABLE CHARACTERS
+  Juste Belmont (Harmony of Dissonance)
+    - X: Vampire Killer, growing with his sub-weapons. Hold X to swing it
+      freely.
+    - RB: Tomes of Fire, Ice, Lightning and Wind. RB opens and closes the tome
+      he wears. While it is open his whip and sub-weapons take its element and
+      hit harder with every copy you own (up to 9), and it uses MP.
+    - Sub-weapons: Knife, Axe, Holy Water, Cross, Bible, their Retro versions,
+      and his own Sacred Fist, Crushing Stone and Faerie (she flies out and
+      hits enemies with her hammer).
+    - Martial art: Fireball. Forward dash on the ground, slide, double jump.
+  Nathan Graves (Circle of the Moon)
+    - X: Hunter's Whip from the start, and 27 more weapons to find: whips of
+      fire, ice, thorns, earth, stone, poison, wind, lightning, light and
+      darkness, swords, claws, tonfas, a hammer, a gun, bare fists, and seven
+      +1 versions. Hold X and his whips keep spinning.
+    - 16 sub-weapons of his own (Fireball, Ice Ball, Quake, Tornado, Black Hole
+      and more) beside the hunters' classic ones.
+    - RB: one of 14 helpers that stay out while he has MP: ten familiars, Fire
+      Orbs, Ice Orbs, Poison Cloud and Mirror Image (a second Nathan).
+    - Almost everything he uses is found in chests; a few things are in the
+      shop once Hard is open.
+  Kid Dracula (Akumajou Special: Boku Dracula-kun)
+    - X: Fireball, growing with his sub-weapon levels (Up + X fires it
+      straight up). At full power it becomes the big fireball.
+    - B / Up + B / Forward + B / Down + B: Homing Shot, Ice Shot, Bomb and
+      Bat Attack.
+    - Y: Umbrella - hold it to block shots from the front.
+    - RB: Bat Form - hold RB in the air to fly level; it uses MP.
+    - Hold Up for his taunt. Pictures and sounds from his NES game.
   Stella & Loretta ("Sisters" in the lobby)
     Two sisters in one character: every stage starts as Stella, and Y swaps
     to the other sister at any time (also in the air).
     - Each sister has her own X weapon and her own sub-weapons (B); defensive
       gear is shared. On the Status page, Y flips between them.
     - Stella fights with her sword. Her sub-weapons: Kamaitachi, Fujin-giri,
-      Fujinzan, Higanbana and Dai-hyojin, plus the Knife, Kunai, R. Dagger
-      and Kunimitsu.
+      Fujinzan, Higanbana, Dai-hyojin and Mikazuki, plus the Knife, Kunai,
+      R. Dagger and Kunimitsu.
     - Loretta casts ice. Her sub-weapons: Grando, Raging Frost, Cocytus and
       Ice Fall (all owned from the start), and Higanbana Tokaben.
     - Levitate (both): hold RB in the air to float; it uses MP. Both sisters
@@ -294,10 +368,13 @@ NEW PLAYABLE CHARACTERS
     - His gun on X, with damage that grows with his sub-weapons.
     - Sub-weapons Max Shot, Optical Shot, Quadruple Ignis (a leaping flame
       kick) and Torpor Crystal, all owned from the start; moves cost MP.
+    - Martial art Blink: he vanishes and reappears further ahead (found in
+      the same chests as Julius's Omnia Vanitas).
   Axe Armor
-    - His own axe, Alucard's shields on Y, a rolling slide and dive kicks with
-      after-images, a raised axe on Up, and his own sub-weapons including
-      Cross Axe and Disc Axe.
+    - Her own axe, Alucard's shields on Y, a rolling slide and dive kicks with
+      after-images, a raised axe on Up, and her own sub-weapons including
+      Cross Axe and Disc Axe (thrown on a chain).
+    - Martial arts: Running Axe, Smash and Deadly Axe, found in chests.
 
 EXPANDED CHARACTERS
   Jonathan
@@ -322,21 +399,42 @@ EXPANDED CHARACTERS
   Alucard
     - Can use the hunters' sub-weapons (as in Symphony of the Night).
     - Symphony of the Night's familiars (Bat, Ghost, Faerie, Demon, Nose
-      Demon, Sword, Half-Faerie), worn in his familiar slot; they gain rank
-      as they are used.
+      Demon, Sword, Half-Faerie) with their original effects, worn in his
+      familiar slot; more copies make them stronger.
+    - Shield Rod and Shield Rod +1: paired with a shield in the other hand,
+      each shield adds its own bonus (stats, resistances, an element or a
+      chance to petrify, poison or curse).
+    - Items from the SOTN Ultimate hack: Alucard Spear and Alucard Spear +1
+      (a standing multi-thrust special), Astral Dagger (its special throws a
+      homing dagger), Double-Bladed Axe and Woodland Shield. The Glaring
+      Cloth and Rainbow Mantle cloaks can be worn by every character.
 
 GAMEPLAY
   - Weapons that grow with sub-weapons or spells (Vampire Killer, Book of
     Binding, and the new characters' weapons) count every sub-weapon / spell
     the character can use, including the new ones.
   - New items placed in stage chests, boss chests, enemy drops and the shop.
+  - Stage Modifiers: press Y on the Select a Chapter page to make that
+    chapter harder (shorter time, more damage taken, tougher enemies, no MP
+    regeneration ...) for a higher Score and more LCK, or to start at a
+    random starting point. Online, the host's choice applies to everyone;
+    the team sees it in the lobby and beside the pause menu. The bonus is
+    shown on the Results page and counted on the leaderboards.
+    Survival has no Stage Modifiers.
 
 MENUS AND SYSTEM
   - Profiles & Saves screen: several local profiles, each with its own saves.
-  - Settings menu: Control Settings (controller / keyboard) and Display
-    Settings (video / screen / camera / window).
+  - Settings menu: Control Settings (controller / keyboard), Sound Settings
+    (the game's page / Custom Music) and Display Settings (video / screen /
+    camera / window).
+  - Voice Language (Sound Settings): English or Japanese voices, whatever the
+    text language.
+  - Custom Music: your own music files (or any game track, or Random) for
+    each chapter's stage and boss music and for the menu music. Folders
+    inside "Custom Music" show as tabs, each with its own Random.
   - Full keyboard support with its own settings page.
-  - Video settings: windowed / borderless / full screen, resolution, vsync.
+  - Video settings: windowed / borderless / full screen, resolution, vsync,
+    and which monitor.
   - The Martial Arts page scrolls when a character has more than five.
   - In-group chat (online): press T to talk to the other players of your
     group, in the lobby and during stages (keyboard only for now).
@@ -345,6 +443,13 @@ MENUS AND SYSTEM
     and Join Game (a list of open public games with region and ping, or join
     by address). Players' addresses are never shown in the list. Players who
     cannot connect directly are joined through a relay automatically.
+    A player whose connection drops out is waited for up to 20 seconds,
+    and a connection that breaks during a stage moves to the relay.
+    Late Joining: wait to join a team that is preparing or playing, and get
+    in when it is next at the Preparations page (the host chooses Notify,
+    Automatic or Off).
+    Online play needs the same version and the same, unchanged game files on
+    every PC. Trainers do not work online.
   - Leaderboards: Online, My Score and Local.
   - Xbox LIVE items removed or replaced.
   - Faster loading of stage graphics (stage art is prepared in the background,
@@ -365,12 +470,23 @@ MENUS AND SYSTEM
                           Made at the first start from your files (section 3).
   Save Data               Your profiles, saves and settings (made on first
                           start; never touched by new versions).
-  Save Data\sources.ini   Where your 18 game files are. Delete it to choose
+  Save Data\sources.ini   Where your 22 game files are. Delete it to choose
                           them again.
   Save Data\built.txt     Which game data has been made. Delete it to have
                           everything made again at the next start.
   Save Data\language.ini  The language you chose (delete it to be asked
                           again at the next start).
+  Save Data\profiles\<profile>\slotN\Save Backups
+                          Copies of that slot's last 3 saves (savedata.1.dat
+                          is the newest) and of the save before the first one
+                          of each day (savedata.daily.dat). A new save only
+                          replaces the old one once it is completely written;
+                          a save found missing or damaged at start is put back
+                          from the newest backup, and the game says so. To go
+                          back to a backup yourself: close the game, copy it
+                          into dchd_savedata and rename it savedata.dat.
+  Harmony of Despair Resurrected Manual.pdf
+                          The instruction manual.
   Chest Drop List.txt     What every chest in every stage can give, and the
                           chances for each character.
   hod.ini                 Optional extra settings (yours).
@@ -388,8 +504,11 @@ Save Data\built.txt and start the game.
     were doing. Note: it contains your Windows folder path, which can include
     your Windows user name.
   - "WRONG FILE" during setup: the file is a different version (another
-    region, a modified or incomplete copy). Only the exact versions listed in
-    section 2 work. For SOTN Ultimate, build the disc with the included v1.4
+    region, a modified or incomplete copy). For the Xbox 360 files only the
+    exact versions listed in section 2 work. A DS or GBA game works in any
+    version that holds the parts the game needs; if yours is refused, please send
+    Save Data\rom_check.txt (it holds only file names and results).
+    For SOTN Ultimate, build the disc with the included v1.4
     builder, not a newer release.
   - "Could not make ... The file may have changed since it was checked": one
     of your files was moved, changed or is on a drive that is not connected.
@@ -398,15 +517,22 @@ Save Data\built.txt and start the game.
     (Windows blocks writing there); Desktop or Documents is fine.
   - Can't host or join online: check the firewall permission (section 3,
     step 6).
+  - "Other game files" beside a game in the list, or a message that online
+    play is off: a file that decides how the game plays was changed, added
+    or removed on one of the PCs. The message names the files; "Repair and
+    Restart" puts them back and keeps the changed ones in Save Data\update\
+    set aside. Pictures, colours, sounds, music and texts may be changed.
 
 
 --------------------------------------------------------------------------------
 11. LICENCES
 --------------------------------------------------------------------------------
-  - Castlevania, Harmony of Despair, Symphony of the Night, Portrait of Ruin
-    and Order of Ecclesia are Konami's. This is an unofficial fan project, not
-    affiliated with or endorsed by Konami. The game data is made from your own
-    copies of the games.
+  - Castlevania, Harmony of Despair, Symphony of the Night, Portrait of
+    Ruin, Order of Ecclesia, Dawn of Sorrow, Circle of the Moon, Harmony of
+    Dissonance and Aria of Sorrow are Konami's. This is an unofficial fan
+    project, not affiliated with or endorsed by Konami. The game data is
+    made from your own copies of the games. The instruction manual shows
+    pictures from the game.
   - FFmpeg (avcodec, avutil, swresample in Game Data\Engine) is used under the
     GNU LGPL version 3; see Game Data\Engine\FFMPEG-LICENSE.txt. Its source
     code is available from https://ffmpeg.org.
@@ -426,10 +552,19 @@ Save Data\built.txt and start the game.
 12. CREDITS
 --------------------------------------------------------------------------------
   Contributors
-    - Goranicle: Spritework and Voicework
+    - Goranicle: Spritework (Stella & Loretta) and Voicework (Stella &
+      Loretta, SOTN Maria, Albus)
     - Lucyfar: Bugtesting and Web Compendium
 
   Claude AI
     Much of this project's programming, research and tooling was done with
     Claude, an AI assistant made by Anthropic.
 
+  Sound effects
+    - Kid Dracula: the "Akumajou Special - Boku Dracula-kun SFX" recordings,
+      from a free community sound archive.
+
+  Artwork
+    - Kid Dracula's portrait (his menu, status and HUD pictures):
+      DarianBelmont, art posted on Reddit:
+      https://www.reddit.com/r/castlevania/comments/1v6rdmc/kid_dracula_art_by_me/
